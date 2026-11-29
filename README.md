@@ -1,5 +1,7 @@
 # nixpak sandboxes
 
+> **项目已迁移。** NixPak 沙盒应用已合并到 [Murkiness4095/nix-packages](https://github.com/Murkiness4095/nix-packages#nixpak-desktop-apps)。本仓库保留原有内容和 Git 历史。请从新仓库获取后续更新。
+
 Sandboxed Linux desktop applications built with
 [nixpak](https://github.com/nixpak/nixpak) (bubblewrap + xdg-dbus-proxy).
 
