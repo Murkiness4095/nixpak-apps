@@ -62,7 +62,7 @@
         emoji=${fonts.emojiNoAscii}/share/fonts/noto/NotoColorEmoji.ttf
         lxgw=${fonts.primaryFile}
         for f in AppleColorEmoji.ttf AppleColorEmoji-fix.ttf; do
-          rm "$fonts/$f"
+          rm -f "$fonts/$f"
           cp "$emoji" "$fonts/$f"
         done
         for f in DIN-Medium.ttf DIN-Regular.ttf DINNextLTPro-QQ.ttf DINNextLTPro.ttf; do
